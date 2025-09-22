@@ -1,0 +1,14 @@
+{
+  "HomePage": {
+    "title": "Hola Mundo!"
+  },
+  "NotFound": {
+    "title": "No encontrado"
+  },
+  "Error": {
+    "title": "Ocurrio un error inesperado",
+    "description": "Oh no! ah ocurrido un error y esto no debia pasar!",
+    "retry": "Volver a intentar",
+    "return_home": "Volver al inicio"
+  }
+}
