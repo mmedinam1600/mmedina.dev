@@ -4,5 +4,88 @@
   },
   "NotFound": {
     "title": "Not Found"
+  },
+  "Navigation": {
+    "home": "Home",
+    "about": "About",
+    "microservices": "Microservices",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "contact": "Contact"
+  },
+  "Hero": {
+    "greeting": "Hello 👋, I'm",
+    "name": "Miguel Medina",
+    "title": "Backend & Microservices Engineer (Python, Rails, Node.js, AWS)",
+    "description": "I enjoy working with fintech startups and helping them scale their microservices with Python, Rails, Node.js and AWS. Designed a microservices ecosystem for banking automation with SQS FIFO and complete traceability in MongoDB.",
+    "tagline": "I design resilient and easy-to-evolve microservices. I focus on performance, observability and event-driven architectures like RabbitMQ.",
+    "preview_cv": "Preview CV",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "About": {
+    "title": "About me",
+    "description": "I design resilient and easy-to-evolve microservices. I focus on performance (e.g., ultra-lightweight endpoints), observability and event-driven architectures like RabbitMQ. Specialized in Python, Ruby on Rails, Node.js and AWS, with experience in FinTech and banking automation."
+  },
+  "Experience": {
+    "title": "Experience",
+    "nexu": {
+      "company": "Nexu",
+      "period": "August 2025 – Present",
+      "position": "FullStack Developer (Ruby on Rails & Angular)",
+      "description": "• Optimized CRM endpoint: 33 MB → 18 KB; searches ~1000× faster (filters + fuzzy + debouncing).\n• Modular CURP validation system (memory/DB/scraping/external service) in Angular 15 monorepo.\n• Led design of services for massive loading of car versions and subsidies, ensuring failure resilience.\n• Participated in internal AI Hackathon, proposing PWA for vehicle management and intelligent advice."
+    },
+    "fairplay": {
+      "company": "Fairplay",
+      "period": "November 2023 – June 2025",
+      "position": "Python Backend Developer (Microservices)",
+      "description": "• **Microservices Architecture** - Designed complete ecosystem for banking management:\n  ◦ Bank Accounts Service (FastAPI) + Approvals Service (decoupled)\n  ◦ Communication via Amazon SQS FIFO (ordered processing, no duplicates)\n  ◦ Complete traceability in MongoDB for audit and monitoring\n  ◦ Distributed, resilient and decoupled system\n\n• **Direct Debit Automation** - Complete automated flow:\n  ◦ Cron jobs processing daily direct debits from PostgreSQL\n  ◦ Automatic TXT file generation for BBVA (Strategy pattern)\n  ◦ Automatic notifications to Microsoft Teams\n  ◦ Bank SFTP integration and response processing\n\n• **Payment Plans Module** - Complete lifecycle management:\n  ◦ Dynamic interface for plan creation (flexible payment terms)\n  ◦ Forms with advanced validations and data integrity\n  ◦ Integration with external microservice for CRUD and validations\n  ◦ Scalable architecture with clear separation of responsibilities"
+    },
+    "indava": {
+      "company": "Indava",
+      "period": "July 2022 – October 2023",
+      "position": "FullStack & SRE",
+      "description": "• Developed REST APIs in PostgreSQL using PostgREST, creating functions with PL/pgSQL for complex business logic.\n• Automated data extraction and analysis with Python for teacher salary datasets in Ohio, implementing data processing pipelines.\n• Performed web scraping on real estate websites using Python (BeautifulSoup) and direct queries to REST APIs.\n• Developed real estate website in Mexico using Drupal CMS as Headless, rendering static content with Next.js application, focusing on optimization, SEO, responsive design and Google Analytics metrics.\n• Managed EC2 instances to deploy test and production environments with Docker and docker-compose.\n• Optimized image loading by uploading documents to AWS S3 and worked using Kanban and SCRUM methodologies."
+    }
+  },
+  "Projects": {
+    "title": "Featured Projects",
+    "konectus": {
+      "name": "Konectus.io",
+      "description": "Multi-channel CRM that unifies WhatsApp, Messenger and Instagram conversations, allowing companies to manage and automate communication with their clients from a single interface. Microservices architecture with FastAPI, Celery and PostgreSQL, with responsive frontend in Next.js and Tailwind CSS.",
+      "visit": "Visit site"
+    },
+    "yardsale": {
+      "name": "YardSaleTreasureHunter",
+      "description": "Independent full-stack platform to help users across the United States discover and publish local garage sales. Combines data aggregation with user-generated listings, including PWA for offline use, automated web scraping and PayPal integration for monetization.",
+      "visit": "Visit site"
+    }
+  },
+  "Skills": {
+    "title": "Skills",
+    "languages": "Languages",
+    "backend": "Backend",
+    "devops": "DevOps"
+  },
+  "Contact": {
+    "title": "Contact",
+    "description": "Want to collaborate on a project or just chat about technology? Write me at mmedinam1600@gmail.com or connect with me on LinkedIn.",
+    "email": "Send email"
+  },
+  "CVPreview": {
+    "title": "CV Preview",
+    "preview_note": "PDF preview. Click 'Download' to save the complete file.",
+    "cancel": "Cancel",
+    "download": "Download PDF"
+  },
+  "Footer": {
+    "made_with": "Made with",
+    "and": "and",
+    "description": "Every line of code written with passion and dedication to create exceptional digital experiences.",
+    "built_with": "Built with",
+    "view_source": "View source code",
+    "rights_reserved": "All rights reserved.",
+    "last_updated": "Last updated:"
   }
 }

@@ -1,0 +1,21 @@
+
+
+services:
+  konectus-landing:
+    container_name: konectus-landing
+    build:
+      context: .
+      dockerfile: deployment/prod.Dockerfile
+      args:
+        NODE_ENV: ${NODE_ENV}
+    restart: always
+    ports:
+      - "4000:3000"
+#    networks:
+#      - konectus_network
+
+# Define a network, which allows containers to communicate
+# with each other, by using their container name as a hostname
+#networks:
+#  konectus_network:
+#    external: true

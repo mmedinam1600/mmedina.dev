@@ -10,5 +10,88 @@
     "description": "Oh no! ah ocurrido un error y esto no debia pasar!",
     "retry": "Volver a intentar",
     "return_home": "Volver al inicio"
+  },
+  "Navigation": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "microservices": "Microservicios",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "contact": "Contacto"
+  },
+  "Hero": {
+    "greeting": "Hola 👋, soy",
+    "name": "Miguel Medina",
+    "title": "Backend & Microservices Engineer (Python, Rails, Node.js, AWS)",
+    "description": "Me gusta trabajar con startups del ámbito financiero y ayudar a escalar sus microservicios con Python, Rails, Node.js y AWS. Diseñé un ecosistema de microservicios para automatización bancaria con SQS FIFO y trazabilidad completa en MongoDB.",
+    "tagline": "Diseño microservicios resilientes y fáciles de evolucionar. Me enfoco en performance, observabilidad y arquitecturas basadas en eventos como RabbitMQ.",
+    "preview_cv": "Previsualizar CV",
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
+  },
+  "About": {
+    "title": "Sobre mí",
+    "description": "Diseño microservicios resilientes y fáciles de evolucionar. Me enfoco en performance (p. ej., endpoints ultra-livianos), observabilidad y arquitecturas basadas en eventos como RabbitMQ. Especializado en Python, Ruby on Rails, Node.js y AWS, con experiencia en FinTech y automatización bancaria."
+  },
+  "Experience": {
+    "title": "Experiencia",
+    "nexu": {
+      "company": "Nexu",
+      "period": "Agosto 2025 – Presente",
+      "position": "Developer FullStack (Ruby on Rails y Angular)",
+      "description": "• Optimicé endpoint CRM: 33 MB → 18 KB; búsquedas ~1000× más rápidas (filtros + fuzzy + debouncing).\n• Sistema de validación CURP modular (memoria/DB/scraping/servicio externo) en monorepo Angular 15.\n• Lideré diseño de servicios para carga masiva de versiones de autos y subsidios, asegurando resiliencia contra fallos.\n• Participé en AI Hackathon interno, proponiendo PWA para gestión de vehículos y asesoría inteligente."
+    },
+    "fairplay": {
+      "company": "Fairplay",
+      "period": "Noviembre 2023 – Junio 2025",
+      "position": "Developer Python Backend (Microservicios)",
+      "description": "• **Arquitectura de Microservicios** - Diseñé ecosistema completo para gestión bancaria:\n  ◦ Bank Accounts Service (FastAPI) + Approvals Service (desacoplado)\n  ◦ Comunicación via Amazon SQS FIFO (procesamiento ordenado, sin duplicados)\n  ◦ Trazabilidad completa en MongoDB para auditoría y monitoreo\n  ◦ Sistema distribuido, resiliente y desacoplado\n\n• **Automatización de Domiciliaciones** - Flujo completo automatizado:\n  ◦ Cron jobs que procesan domiciliaciones diarias desde PostgreSQL\n  ◦ Generación automática de archivos TXT para BBVA (patrón Strategy)\n  ◦ Notificaciones automáticas a Microsoft Teams\n  ◦ Integración SFTP bancaria y procesamiento de respuestas\n\n• **Módulo de Planes de Pago** - Gestión completa del ciclo de vida:\n  ◦ Interfaz dinámica para creación de planes (payment terms flexibles)\n  ◦ Formularios con validaciones avanzadas y integridad de datos\n  ◦ Integración con microservicio externo para CRUD y validaciones\n  ◦ Arquitectura escalable con separación clara de responsabilidades"
+    },
+    "indava": {
+      "company": "Indava",
+      "period": "Julio 2022 – Octubre 2023",
+      "position": "FullStack & SRE",
+      "description": "• Desarrollé APIs REST en PostgreSQL usando PostgREST, creando funciones con PL/pgSQL para lógica de negocio compleja.\n• Automatizé extracción y análisis de datos con Python para datasets de salarios de maestros en Ohio, implementando pipelines de procesamiento de datos.\n• Realicé web scraping en sitios web inmobiliarios usando Python (BeautifulSoup) y consultas directas a APIs REST.\n• Desarrollé sitio web inmobiliario en México usando Drupal CMS como Headless, renderizando contenido estático con aplicación Next.js, enfocándome en optimización, SEO, diseño responsivo y métricas de Google Analytics.\n• Gestioné instancias EC2 para desplegar entornos de prueba y producción con Docker y docker-compose.\n• Optimicé carga de imágenes subiendo documentos a AWS S3 y trabajé con metodologías Kanban y SCRUM."
+    }
+  },
+  "Projects": {
+    "title": "Proyectos Destacados",
+    "konectus": {
+      "name": "Konectus.io",
+      "description": "CRM multicanal que unifica conversaciones de WhatsApp, Messenger e Instagram, permitiendo a las empresas gestionar y automatizar la comunicación con sus clientes desde una sola interfaz. Arquitectura de microservicios con FastAPI, Celery y PostgreSQL, con frontend responsivo en Next.js y Tailwind CSS.",
+      "visit": "Visitar sitio"
+    },
+    "yardsale": {
+      "name": "YardSaleTreasureHunter",
+      "description": "Plataforma full-stack independiente para ayudar a usuarios en Estados Unidos a descubrir y publicar ventas de garage locales. Combina agregación de datos con listados generados por usuarios, incluyendo PWA para uso offline, web scraping automatizado y integración con PayPal para monetización.",
+      "visit": "Visitar sitio"
+    }
+  },
+  "Skills": {
+    "title": "Habilidades",
+    "languages": "Lenguajes",
+    "backend": "Backend",
+    "devops": "DevOps"
+  },
+  "Contact": {
+    "title": "Contacto",
+    "description": "¿Quieres colaborar en un proyecto o simplemente platicar sobre tecnología? Escríbeme a mmedinam1600@gmail.com o conéctame en LinkedIn.",
+    "email": "Enviar email"
+  },
+  "CVPreview": {
+    "title": "Previsualización del CV",
+    "preview_note": "Vista previa del PDF. Haz clic en 'Descargar' para guardar el archivo completo.",
+    "cancel": "Cancelar",
+    "download": "Descargar PDF"
+  },
+  "Footer": {
+    "made_with": "Hecho con",
+    "and": "y",
+    "description": "Cada línea de código escrita con pasión y dedicación para crear experiencias digitales excepcionales.",
+    "built_with": "Construido con",
+    "view_source": "Ver código fuente",
+    "rights_reserved": "Todos los derechos reservados.",
+    "last_updated": "Última actualización:"
   }
 }

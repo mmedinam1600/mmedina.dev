@@ -1,0 +1,8 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="16" fill="#10B981"/>
+  
+  <!-- Letter M - Clean design -->
+  <path d="M10 8 L10 24 L14 24 L14 16 L18 16 L18 24 L22 24 L22 8 L18 8 L14 8 L10 8 Z" 
+        fill="white"/>
+</svg>
